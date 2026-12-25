@@ -6,7 +6,7 @@
   const KB = window.KB;
   const esc = KB.escapeHTML;
   const remote = window.KBStore.remote;
-  const credentials = remote ? null : { user: "admin", password: "Khout2026!" };
+  const credentials = remote ? null : { user: "admin@lkhout2027", password: "Khout@blouse2026!" };
   if (remote) {
     $("adminModeLabel").textContent = "Boutique en ligne";
     $("adminLoginNote").textContent = "Connexion sécurisée à la boutique.";
